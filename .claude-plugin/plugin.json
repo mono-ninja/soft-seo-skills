@@ -1,0 +1,14 @@
+{
+  "name": "soft-seo",
+  "displayName": "Soft SEO",
+  "version": "1.0.0",
+  "description": "Analyze a WordPress site from the export of the Soft SEO plugin and get back files it can import: titles, descriptions, image alt texts, internal links, redirects, settings.",
+  "author": {
+    "name": "mono-ninja",
+    "url": "https://github.com/mono-ninja"
+  },
+  "homepage": "https://github.com/mono-ninja/soft-seo-skills",
+  "repository": "https://github.com/mono-ninja/soft-seo-skills",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["wordpress", "seo", "soft-seo", "seo-audit", "alt-text", "internal-links"]
+}

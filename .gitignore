@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS, editors
+.DS_Store
+.idea/
+.vscode/
+
+# Packages of a release (attached to the GitHub release, not committed)
+/dist/
+
+# Exports and reports of real sites never belong here
+*.zip
+soft-seo-export-*/
+soft-seo-report/

@@ -1,0 +1,15 @@
+{
+  "name": "soft-seo-skills",
+  "description": "Agent skills for the Soft SEO plugin for WordPress",
+  "owner": {
+    "name": "mono-ninja",
+    "url": "https://github.com/mono-ninja"
+  },
+  "plugins": [
+    {
+      "name": "soft-seo",
+      "source": "./",
+      "description": "Site analysis from a Soft SEO export, and Soft SEO settings for a site"
+    }
+  ]
+}
