@@ -89,11 +89,11 @@ Content added before or after each post in the feed. HTML allowed.
 
 ### Breadcrumbs
 
-The trail printed by [soft_seo_breadcrumb], soft_seo_the_breadcrumbs() and the Soft SEO breadcrumbs block; the same trail becomes the BreadcrumbList schema (when the Schema module is on).
+The trail printed by [soft_seo_breadcrumb] and soft_seo_the_breadcrumbs(); the same trail becomes the BreadcrumbList schema (when the Schema module is on).
 
 | key | type | label | default | values / notes |
 |---|---|---|---|---|
-| `breadcrumbs` | toggle | Enable breadcrumbs | `true` | Turning this off hides breadcrumbs inserted with the shortcode, the template tag and the block. |
+| `breadcrumbs` | toggle | Enable breadcrumbs | `true` | Turning this off hides breadcrumbs inserted with the shortcode and the template tag. |
 | `breadcrumbs_separator` | select | Separator | `"/"` | values: `/`, `-`, `–`, `—`, `»`, `›`, `|`, `•`; shown when `breadcrumbs` = true |
 | `breadcrumbs_prefix` | text | Prefix | `""` | shown when `breadcrumbs` = true; Text before the trail, e.g. "You are here:". |
 | `breadcrumbs_home` | toggle | Show homepage link | `true` | shown when `breadcrumbs` = true; The first crumb links to the homepage. |

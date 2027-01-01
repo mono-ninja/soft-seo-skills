@@ -37,7 +37,7 @@ Trust the bundle's `environment.modules`, not this table: it says what runs on t
 **Coexistence mode.** While Yoast, Rank Math, AIOSEO, SEOPress or The SEO Framework is active (or General →
 Site output is off), Soft SEO prints **nothing** on the frontend: no title, meta, canonical, schema,
 sitemaps, robots.txt, redirects (`environment.frontend_enabled = false`). Exceptions that work anyway: the
-addresses of URL Aliases, the 404 Monitor's log, hidden shortcodes, content blocks. The bundle's `effective` values
+addresses of URL Aliases, the 404 Monitor's log, hidden shortcodes. The bundle's `effective` values
 then describe what Soft SEO *will* print after the switch, not what the site prints now.
 
 ## Page types
@@ -149,7 +149,7 @@ redirects, or that is noindex only through a filter — such pages stay in the s
 One `@graph` per page, only while the Schema module runs, output is on, and Soft SEO's robots make the page
 indexable. Order:
 
-1. FAQ / HowTo nodes from content blocks;
+1. FAQ / HowTo nodes from the content (`[soft_seo_faq]`, `[soft_seo_howto]`, Rank Math / Yoast blocks of migrated posts);
 2. the object's own entities (SEO box → Schema; a card can be switched off on the page) — **or, when it has
    none (not even a disabled one)**, the **default schema** of the post type (Titles & Meta → `{Type}` →
    Default schema type for {Type} + Article type for {Type}: Posts default to Article / BlogPosting, other types

@@ -202,7 +202,7 @@ pages — a popup builder's — is left out), statuses of `manifest.options.stat
 | `schema.none` | "No schema" for this page |
 | `schema.default` | `@type` the post type's default schema adds (e.g. `BlogPosting`), null when none applies |
 | `schema.templates` | templates that reach the object: `[{id, title, types, mode}]` (`mode` include / insert) |
-| `schema.content` | types built from content blocks (FAQ, HowTo) |
+| `schema.content` | types built from the content: `[soft_seo_faq]` / `[soft_seo_howto]` and migrated Rank Math / Yoast blocks (FAQ, HowTo) |
 
 Nothing is printed when the page is noindex. See `plugin.md` → Schema.
 
@@ -214,7 +214,7 @@ Nothing is printed when the page is noindex. See `plugin.md` → Schema.
 | `content.has_excerpt` | a saved excerpt exists (it becomes the description when no own one is set) |
 | `content.featured_image` | has a featured image |
 | `content.password` | password-protected (noindex by default) |
-| `content.blocks` | Soft SEO blocks / shortcodes found (`soft-seo/faq`, `soft-seo/howto`, `soft-seo/toc`, …) |
+| `content.blocks` | Soft SEO shortcodes found (`soft_seo_faq`, `soft_seo_howto`, `soft_seo_toc`, …); the plugin has no Gutenberg blocks |
 | `content.text` | plain text, only when the export was asked for it ("Include the text of every post", `--content`), cut to 20,000 characters; null otherwise |
 
 ### `content/terms.jsonl`

@@ -1,7 +1,7 @@
 {
   "name": "soft-seo",
   "displayName": "Soft SEO",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Analyze a WordPress site from the export of the Soft SEO plugin and get back files it can import: titles, descriptions, image alt texts, internal links, redirects, settings.",
   "author": {
     "name": "mono-ninja",
